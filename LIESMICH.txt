@@ -1,0 +1,26 @@
+DEBORA VORSORGE, HANDY-APP
+
+Was ist das?
+Die App fürs Handy zur Beratung von Mitarbeitern: „Konzept Altersversorgung“ wie der Schnellrechner in DEBORA und
+„Schnellrechner bAV“ mit Brutto-Netto, Brutto- und Nettoaufwand und dem bAV-Rechner der Arbeitnehmerberatung samt
+Varianten. Sie läuft im Browser des Handys, startet vom Home-Bildschirm wie
+eine App und braucht danach kein Netz. Alle Daten bleiben auf dem Handy, zu DEBORA gehen sie nur verschlüsselt per
+QR-Code. Die Tarifwerte und Texte kommen ebenfalls verschlüsselt aus DEBORA, im Code der App stehen sie nicht.
+
+Einrichten (einmal)
+1. Den Ordner DEBORA-vorsorge mit allen Dateien auf einen Webspace mit HTTPS legen, zum Beispiel
+   https://beispiel.de/vorsorge/. Es reicht reiner Webspace, ohne Datenbank und ohne Programme auf dem Server.
+2. Auf dem iPhone den Link in Safari öffnen, auf Teilen tippen und „Zum Home-Bildschirm“ wählen.
+3. Die App vom Home-Bildschirm starten. Ab jetzt immer von dort öffnen, nicht im Safari-Tab: Safari löscht Daten von
+   Seiten, die eine Woche nicht besucht wurden, die App vom Home-Bildschirm nicht.
+4. Das Handy muss mit DEBORA gekoppelt sein (wie für DEBORA unterwegs). In DEBORA bei „DEBORA unterwegs“ den Reiter
+   „Vorsorge-App“ öffnen, in der App oben rechts „Rechenwerte laden“ (Pfeil nach unten) antippen und den
+   Bildschirm erfassen.
+5. Beim ersten Scannen fragt das iPhone nach der Kamera, bitte erlauben.
+
+Neue Rechenwerte
+Nach einer Änderung unter Einstellungen > Rechenwerte in DEBORA einmal „Rechenwerte laden“ wiederholen.
+
+Neue Version
+Die Dateien auf dem Webspace ersetzen, bei GitHub Pages vorher den Ordner „assets“ löschen. Vorher am besten alle
+Beratungen an DEBORA übertragen.
